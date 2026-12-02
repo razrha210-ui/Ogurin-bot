@@ -62,4 +62,5 @@ async def on_message(message):
         await message.channel.send(f'Sama-sama {Torena}! Ogurin seneng bisa bantu kamu. Jangan lupa makan ya, Ogurin peduli banget sama kamu.')
 
 # --- TEMPEL TOKEN LU DI SINI ---
-client.run('MTU3NzU0NzkzMDc4NzkwNTY0Ng.GlBDZG.l-hEpOKXBOPVZ5p7f3BbAhf38fDOvDaST_-V2g')
+import os
+client.run(os.getenv('DISCORD_TOKEN'))
