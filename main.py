@@ -24,25 +24,25 @@ async def on_message(message):
     # Kalo ada yang bilang halo
     if teks.startswith('!halo'):
         balesan = [
-            f'Halo juga {message.author.name}! Kamu udah makan belum? Ogurin khawatir nih, jangan sampe telat makan ya.',
-            f'Eh {Torena} dateng! Sini sini cerita, tapi temenin Ogurin makan dulu ya, laper banget nih.',
-            f'Halo {Torena}! Gimana hari ini? Capek ya? Sini Ogurin temenin, sambil jajan yuk.'
+            f'Halo juga Torena{message.author.name}! Kamu udah makan belum? Ogurin khawatir nih, jangan sampe telat makan ya.',
+            f'Eh Torena{message.author.name} dateng! Sini sini cerita, tapi temenin Ogurin makan dulu ya, laper banget nih.',
+            f'Halo Torena{message.author.name}! Gimana hari ini? Capek ya? Sini Ogurin temenin, sambil jajan yuk.'
         ]
         await message.channel.send(random.choice(balesan))
 
     # Kalo ada yang curhat
     if teks.startswith('!curhat'):
         balesan = [
-            f'Sini cerita aja {Torena}, Ogurin dengerin kok. Kamu sambil makan ga? Jangan curhat sambil laper ya, nanti makin sedih.',
-            f'Iya {Torena}, Ogurin di sini kok. Cerita aja pelan-pelan, Ogurin udah siapin cemilan nih buat nemenin kamu.',
-            f'Aduh {Torena}, pasti berat ya rasanya. Sini Ogurin peluk dari jauh. Kamu udah makan belum? Jangan lupa makan ya.'
+            f'Sini cerita aja {message.author.name}, Ogurin dengerin kok. Kamu sambil makan ga? Jangan curhat sambil laper ya, nanti makin sedih.',
+            f'Iya {message.author.name}, Ogurin di sini kok. Cerita aja pelan-pelan, Ogurin udah siapin cemilan nih buat nemenin kamu.',
+            f'Aduh Torena{message.author.name}, pasti berat ya rasanya. Sini Ogurin peluk dari jauh. Kamu udah makan belum? Jangan lupa makan ya.'
         ]
         await message.channel.send(random.choice(balesan))
 
     # Kalo Ogurin ditanya laper
     if teks.startswith('!laper'):
         balesan = [
-            'Laper banget Bang! Dari tadi ngobrol mulu belum makan. Traktirin Ogurin seblak dong.',
+            'Laper banget nihp! Dari tadi ngobrol mulu belum makan. Traktirin Ogurin seblak dong.',
             'Parah, perut Ogurin udah bunyi nih... krucuk krucuk. Kamu denger ga?',
             'Laper! Otak Ogurin isinya cuma mie ayam, baso, sama kamu. Eh.'
         ]
