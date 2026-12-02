@@ -24,7 +24,7 @@ async def on_message(message):
     # Kalo ada yang bilang halo
     if teks.startswith('!halo'):
         balesan = [
-            f'Halo juga {Torena}! Kamu udah makan belum? Ogurin khawatir nih, jangan sampe telat makan ya.',
+            f'Halo juga {message.author.name}! Kamu udah makan belum? Ogurin khawatir nih, jangan sampe telat makan ya.',
             f'Eh {Torena} dateng! Sini sini cerita, tapi temenin Ogurin makan dulu ya, laper banget nih.',
             f'Halo {Torena}! Gimana hari ini? Capek ya? Sini Ogurin temenin, sambil jajan yuk.'
         ]
